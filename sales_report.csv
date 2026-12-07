@@ -1,0 +1,12 @@
+﻿Sale ID,Customer Name,Product ID,Product Name,Quantity,Price,Total,Sale Date,User
+1,Ravi Kumar,P001,Laptop,2,55000.0,110000.0,2026-09-19 22:38:54,Antony
+2,Priya,P002,Wireless Mouse,3,850.0,2550.0,2026-09-19 22:39:44,Antony
+3,Arun,P003,Keyboard,2,1200.0,2400.0,2026-09-19 22:41:02,Antony
+4,Karthik,P006,Webcam,3,2800.0,8400.0,2026-09-19 23:56:05,Antony
+5,Divya,P008,HDMI Cable,5,600.0,3000.0,2026-09-19 23:56:27,Antony
+6,Rajesh,P010,Laptop Bag,1,1500.0,1500.0,2026-09-19 23:57:20,Antony
+7,Anitha,P012,Office Table,2,9500.0,19000.0,2026-09-19 23:57:59,Antony
+8,Kavya,P015,Pen Pack,10,100.0,1000.0,2026-09-19 23:58:24,Antony
+9,Mohan,P018,SSD 1TB,2,7200.0,14400.0,2026-09-19 23:58:47,Antony
+10,Lakshmi,P019,Memory Card 128GB,3,1100.0,3300.0,2026-09-19 23:59:08,Antony
+11,Vignesh,P020,USB Flash Drive 64GB,1,750.0,750.0,2026-09-19 23:59:29,Antony
